@@ -1,0 +1,9 @@
+
+{
+  "name": "E-Care AI Healthcare Platform",
+  "description": "A comprehensive AI-powered healthcare platform providing symptom analysis, appointment booking, medicine reminders, and health tracking in a modern dark interface.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

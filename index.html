@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Care | Professional AI Health</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+      
+      :root {
+        --bg-deep: #050505;
+        --bg-card: #0f0f0f;
+        --bg-sidebar: #0a0a0a;
+        --text-main: #f1f5f9;
+        --text-sub: #94a3b8;
+        --border-color: rgba(255, 255, 255, 0.05);
+        --accent: #22d3ee;
+      }
+
+      body.light-mode {
+        --bg-deep: #f8fafc;
+        --bg-card: #ffffff;
+        --bg-sidebar: #f1f5f9;
+        --text-main: #0f172a;
+        --text-sub: #475569;
+        --border-color: rgba(0, 0, 0, 0.06);
+      }
+
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: var(--bg-deep);
+        color: var(--text-main);
+        margin: 0;
+        overflow-x: hidden;
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+
+      .theme-transition {
+        transition: all 0.3s ease;
+      }
+
+      /* Utility overrides for light mode */
+      body.light-mode .bg-\[\#050505\] { background-color: var(--bg-deep) !important; }
+      body.light-mode .bg-\[\#0f0f0f\] { background-color: var(--bg-card) !important; }
+      body.light-mode .bg-\[\#0a0a0a\] { background-color: var(--bg-sidebar) !important; }
+      body.light-mode .text-white { color: var(--text-main) !important; }
+      body.light-mode .text-slate-100 { color: var(--text-main) !important; }
+      body.light-mode .text-slate-200 { color: var(--text-main) !important; }
+      body.light-mode .text-slate-400 { color: var(--text-sub) !important; }
+      body.light-mode .text-slate-500 { color: var(--text-sub) !important; }
+      body.light-mode .border-white\/5 { border-color: var(--border-color) !important; }
+      body.light-mode .bg-white\/\[0\.02\] { background-color: rgba(0,0,0,0.02) !important; }
+      body.light-mode .bg-white\/\[0\.03\] { background-color: rgba(0,0,0,0.03) !important; }
+      body.light-mode .bg-white\/5 { background-color: rgba(0,0,0,0.04) !important; }
+      body.light-mode .bg-slate-900 { background-color: #e2e8f0 !important; }
+      body.light-mode .bg-slate-950 { background-color: #cbd5e1 !important; }
+
+      .animate-fadeIn { animation: fadeIn 0.4s ease-out; }
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+      
+      ::-webkit-scrollbar { width: 6px; }
+      ::-webkit-scrollbar-track { background: var(--bg-deep); }
+      ::-webkit-scrollbar-thumb { background: #334155; border-radius: 10px; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
